@@ -1,0 +1,26 @@
+domain,expected_band,expected_status,why
+sixtyfour.ai,low,ok,AI identity intelligence and research API for risk teams not an agency
+f4.dev,low,ok,Engineering drawing GD&T analysis software not a marketing agency
+munzaisolutions.com,high,ok,B2B sales outsourcing and outbound lead generation agency
+devsinc.com,low,ok,Large software engineering and digital transformation firm not a lead gen agency
+uppercasefintech.io,fallback,fallback,No live indexed site found likely dead or synthetic domain
+elayne.com,low,ok,Estate settlement and bereavement support platform not a B2B agency
+expand.ai,low,ok,Web scraping and search API for AI agents not a marketing agency
+gbatteries.com,low,ok,Hard tech Li-metal battery company for electric mobility not an agency
+zephyrfusion.com,low,ok,In-orbit nuclear fusion energy startup not a marketing agency
+turionspace.com,low,ok,Spacecraft and orbital logistics company not a marketing agency
+draftwise.com,low,ok,Legal AI contract drafting SaaS for law firms not an agency
+i2cinc.com,low,ok,Large global banking and payments processing platform not an agency
+superglue.ai,low,ok,AI agent platform for enterprise ERP implementations not an agency
+martal.ca,high,ok,B2B lead generation and outbound sales agency though larger team
+apollo.io,low,ok,Large B2B sales intelligence and outreach SaaS platform not an agency
+leads4contact.com,fallback,fallback,B2B lead gen agency listed online but site appears unindexed or offline
+dimely.com,low,ok,Contract-to-cash revenue automation SaaS for finance teams not an agency
+musicarena.io,low,ok,AI music generation voting site not a B2B marketing agency
+hatchways.io,low,ok,Technical interview and coding assessment platform not an agency
+menza.ai,fallback,fallback,Acquired startup with a very short acquisition notice under 200 chars
+farel.io,low,ok,Airline operating system SaaS not a marketing or lead gen agency
+trgpakistan.com.pk,low,ok,Large BPO investment holding company not a small lead gen agency
+www.hubspot.com,low,ok,Large CRM SaaS company not a small agency
+salesforce.com,low,ok,Enterprise software company not a small agency
+no-such-agency-99104.com,fallback,fallback,Fake domain should trigger homepage unavailable fallback
