@@ -1,0 +1,51 @@
+### Switch between test URL (requires clicking Listen) and production URL (requires workflow Active)
+@baseUrl = http://localhost:5678/webhook
+# @baseUrl = http://localhost:5678/webhook
+
+### Test 1: Small B2B outbound / lead-gen agency (Expect: status "ok", HIGH score)
+POST {{baseUrl}}/research
+Content-Type: application/json
+
+{
+  "domain": "omc.com"
+}
+
+### Test 2: Second B2B lead-gen agency (Expect: status "ok", HIGH score)
+POST {{baseUrl}}/research
+Content-Type: application/json
+
+{
+  "domain": "belkins.io"
+}
+
+### Test 3: Large well-known company (Expect: status "ok", LOW score)
+POST {{baseUrl}}/research
+Content-Type: application/json
+
+{
+  "domain": "stripe.com"
+}
+
+### Test 4: Small non-agency business - coffee roaster (Expect: status "ok", LOW score)
+POST {{baseUrl}}/research
+Content-Type: application/json
+
+{
+  "domain": "coffedroasters.com"
+}
+
+### Test 5: Broken / made-up domain (Expect: status "fallback", fit_score null)
+POST {{baseUrl}}/research
+Content-Type: application/json
+
+{
+  "domain": "no-such-company-48213.com"
+}
+
+### Bonus Test 6: Invalid domain format (Expect: status "fallback", reason "invalid domain")
+POST {{baseUrl}}/research
+Content-Type: application/json
+
+{
+  "domain": "bad_domain"
+}
